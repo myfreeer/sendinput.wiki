@@ -14,3 +14,5 @@
 |CLICK<br>LCLICK<br>LEFTCLICK | Move mouse cursor to location from parameters and simulate a left click | same as above |same as above|`${CLICK 800 600}`|
 |RCLICK<br>RIGHTCLICK | Move mouse cursor to location from parameters and simulate a right click | same as above |same as above|`${RCLICK 800 600}`|
 |MCLICK<br>MIDDLECLICK | Move mouse cursor to location from parameters and simulate a middle click (meaning clicking the scroll wheel) | same as above |same as above|`${MCLICK 800 600}`|
+
+Note: You may get the (x,y) values using [sendmouse](https://github.com/myfreeer/sendmouse) tool
