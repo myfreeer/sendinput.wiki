@@ -1,89 +1,89 @@
 # Simple Command
 
-|**Command**|Virtual-Key Codes|
-|-----------|---------|
-|${BACKSPACE}<br>${BS}<br>${BKSP}<br> | `VK_BACK` |
-|${SPACE}<br> | `VK_SPACE` |
-|${TAB}<br> | `VK_TAB` |
-|${CLEAR}<br> | `VK_CLEAR` |
-|${ENTER}<br> | `VK_RETURN` |
-|${SHIFT}<br> | `VK_SHIFT` |
-|${CTRL}<br> | `VK_CONTROL` |
-|${ALT}<br> | `VK_MENU` |
-|${PAUSE}<br> | `VK_PAUSE` |
-|${CAPS}<br>${CAPSLOCK}<br> | `VK_CAPITAL` |
-|${ESC}<br> | `VK_ESCAPE` |
-|${PAGEUP}<br>${PGUP}<br> | `VK_PRIOR` |
-|${PAGEDOWN}<br>${PGDN}<br> | `VK_NEXT` |
-|${END}<br> | `VK_END` |
-|${HOME}<br> | `VK_HOME` |
-|${LEFTARROW}<br>${LEFT}<br> | `VK_LEFT` |
-|${UPARROW}<br>${UP}<br> | `VK_UP` |
-|${RIGHTARROW}<br>${RIGHT}<br> | `VK_RIGHT` |
-|${DOWNARROW}<br>${DOWN}<br> | `VK_DOWN` |
-|${SELECT}<br> | `VK_SELECT` |
-|${PRINT}<br> | `VK_PRINT` |
-|${EXECUTE}<br> | `VK_EXECUTE` |
-|${PRINTSCREEN}<br>${PRTSC}<br> | `VK_SNAPSHOT` |
-|${INS}<br>${INSERT}<br> | `VK_INSERT` |
-|${DEL}<br>${DELETE}<br> | `VK_DELETE` |
-|${HELP}<br> | `VK_HELP` |
-|${NUM}<br>${NUMLOCK}<br> | `VK_NUMLOCK` |
-|${SCROLLLOCK}<br> | `VK_SCROLL` |
-|${LEFTWINDOWS}<br>${LWIN}<br> | `VK_LWIN` |
-|${RIGHTWINDOWS}<br>${RWIN}<br> | `VK_RWIN` |
-|${APPLICATIONS}<br> | `VK_APPS` |
-|${COMPUTERSLEEP}<br> | `VK_SLEEP` |
-|${MULTIPLY}<br> | `VK_MULTIPLY` |
-|${ADD}<br> | `VK_ADD` |
-|${SEPARATOR}<br> | `VK_SEPARATOR` |
-|${SUBTRACT}<br> | `VK_SUBTRACT` |
-|${DECIMAL}<br> | `VK_DECIMAL` |
-|${DIVIDE}<br> | `VK_DIVIDE` |
-|${NUM0}<br>${NUMPAD0}<br> | `VK_NUMPAD0` |
-|${NUM1}<br>${NUMPAD1}<br> | `VK_NUMPAD1` |
-|${NUM2}<br>${NUMPAD2}<br> | `VK_NUMPAD2` |
-|${NUM3}<br>${NUMPAD3}<br> | `VK_NUMPAD3` |
-|${NUM4}<br>${NUMPAD4}<br> | `VK_NUMPAD4` |
-|${NUM5}<br>${NUMPAD5}<br> | `VK_NUMPAD5` |
-|${NUM6}<br>${NUMPAD6}<br> | `VK_NUMPAD6` |
-|${NUM7}<br>${NUMPAD7}<br> | `VK_NUMPAD7` |
-|${NUM8}<br>${NUMPAD8}<br> | `VK_NUMPAD8` |
-|${NUM9}<br>${NUMPAD9}<br> | `VK_NUMPAD9` |
-|${F1}<br> | `VK_F1` |
-|${F2}<br> | `VK_F2` |
-|${F3}<br> | `VK_F3` |
-|${F4}<br> | `VK_F4` |
-|${F5}<br> | `VK_F5` |
-|${F6}<br> | `VK_F6` |
-|${F7}<br> | `VK_F7` |
-|${F8}<br> | `VK_F8` |
-|${F9}<br> | `VK_F9` |
-|${F10}<br> | `VK_F10` |
-|${F11}<br> | `VK_F11` |
-|${F12}<br> | `VK_F12` |
-|${F13}<br> | `VK_F13` |
-|${F14}<br> | `VK_F14` |
-|${F15}<br> | `VK_F15` |
-|${F16}<br> | `VK_F16` |
-|${F17}<br> | `VK_F17` |
-|${F18}<br> | `VK_F18` |
-|${F19}<br> | `VK_F19` |
-|${F20}<br> | `VK_F20` |
-|${F21}<br> | `VK_F21` |
-|${F22}<br> | `VK_F22` |
-|${F23}<br> | `VK_F23` |
-|${F24}<br> | `VK_F24` |
-|${LEFTSHIFT}<br>${LSHIFT}<br> | `VK_LSHIFT` |
-|${RIGHTSHIFT}<br>${RSHIFT}<br> | `VK_RSHIFT` |
-|${LEFTCONTROL}<br>${LCTRL}<br> | `VK_LCONTROL` |
-|${RIGHTCONTROL}<br>${RCTRL}<br> | `VK_RCONTROL` |
-|${LEFTMENU}<br>${LMENU}<br>${LALT}<br> | `VK_LMENU` |
-|${RIGHTMENU}<br>${RMENU}<br>${RALT}<br> | `VK_RMENU` |
-|${IMEPROCESS}<br> | `VK_PROCESSKEY` |
-|${LBUTTON}<br> | `VK_LBUTTON` |
-|${RBUTTON}<br> | `VK_RBUTTON` |
-|${CANCEL}<br> | `VK_CANCEL` |
-|${MBUTTON}<br> | `VK_MBUTTON` |
-|${XBUTTON1}<br> | `VK_XBUTTON1` |
-|${XBUTTON2}<br> | `VK_XBUTTON2` |
+|**Command**|Virtual-Key Code|Description|
+|-----------|---------|----------|
+|${BACKSPACE}<br>${BS}<br>${BKSP}<br> | `VK_BACK` | BACKSPACE key |
+| ${SPACE}<br> | `VK_SPACE` | SPACEBAR |
+| ${TAB}<br> | `VK_TAB` | TAB key |
+| ${CLEAR}<br> | `VK_CLEAR` | CLEAR key |
+| ${ENTER}<br> | `VK_RETURN` | ENTER key |
+| ${SHIFT}<br> | `VK_SHIFT` | SHIFT key |
+| ${CTRL}<br> | `VK_CONTROL` | CTRL key |
+| ${ALT}<br> | `VK_MENU` | ALT key |
+| ${PAUSE}<br> | `VK_PAUSE` | PAUSE key |
+| ${CAPS}<br>${CAPSLOCK}<br> | `VK_CAPITAL` | CAPS LOCK key |
+| ${ESC}<br> | `VK_ESCAPE` | ESC key |
+| ${PAGEUP}<br>${PGUP}<br> | `VK_PRIOR` | PAGE UP key |
+| ${PAGEDOWN}<br>${PGDN}<br> | `VK_NEXT` | PAGE DOWN key |
+| ${END}<br> | `VK_END` | END key |
+| ${HOME}<br> | `VK_HOME` | HOME key |
+| ${LEFTARROW}<br>${LEFT}<br> | `VK_LEFT` | LEFT ARROW key |
+| ${UPARROW}<br>${UP}<br> | `VK_UP` | UP ARROW key |
+| ${RIGHTARROW}<br>${RIGHT}<br> | `VK_RIGHT` | RIGHT ARROW key |
+| ${DOWNARROW}<br>${DOWN}<br> | `VK_DOWN` | DOWN ARROW key |
+| ${SELECT}<br> | `VK_SELECT` | SELECT key |
+| ${PRINT}<br> | `VK_PRINT` | PRINT key |
+| ${EXECUTE}<br> | `VK_EXECUTE` | EXECUTE key |
+| ${PRINTSCREEN}<br>${PRTSC}<br> | `VK_SNAPSHOT` | PRINT SCREEN key |
+| ${INS}<br>${INSERT}<br> | `VK_INSERT` | INS key |
+| ${DEL}<br>${DELETE}<br> | `VK_DELETE` | DEL key |
+| ${HELP}<br> | `VK_HELP` | HELP key |
+| ${NUM}<br>${NUMLOCK}<br> | `VK_NUMLOCK` | NUM LOCK key |
+| ${SCROLLLOCK}<br> | `VK_SCROLL` | SCROLL LOCK key |
+| ${LEFTWINDOWS}<br>${LWIN}<br> | `VK_LWIN` | Left Windows key (Natural keyboard) |
+| ${RIGHTWINDOWS}<br>${RWIN}<br> | `VK_RWIN` | Right Windows key (Natural keyboard) |
+| ${APPLICATIONS}<br> | `VK_APPS` | Applications key (Natural keyboard) |
+| ${COMPUTERSLEEP}<br> | `VK_SLEEP` | Computer Sleep key |
+| ${MULTIPLY}<br> | `VK_MULTIPLY` | Multiply key |
+| ${ADD}<br> | `VK_ADD` | Add key |
+| ${SEPARATOR}<br> | `VK_SEPARATOR` | Separator key |
+| ${SUBTRACT}<br> | `VK_SUBTRACT` | Subtract key |
+| ${DECIMAL}<br> | `VK_DECIMAL` | Decimal key |
+| ${DIVIDE}<br> | `VK_DIVIDE` | Divide key |
+| ${NUM0}<br>${NUMPAD0}<br> | `VK_NUMPAD0` | Numeric keypad 0 key |
+| ${NUM1}<br>${NUMPAD1}<br> | `VK_NUMPAD1` | Numeric keypad 1 key |
+| ${NUM2}<br>${NUMPAD2}<br> | `VK_NUMPAD2` | Numeric keypad 2 key |
+| ${NUM3}<br>${NUMPAD3}<br> | `VK_NUMPAD3` | Numeric keypad 3 key |
+| ${NUM4}<br>${NUMPAD4}<br> | `VK_NUMPAD4` | Numeric keypad 4 key |
+| ${NUM5}<br>${NUMPAD5}<br> | `VK_NUMPAD5` | Numeric keypad 5 key |
+| ${NUM6}<br>${NUMPAD6}<br> | `VK_NUMPAD6` | Numeric keypad 6 key |
+| ${NUM7}<br>${NUMPAD7}<br> | `VK_NUMPAD7` | Numeric keypad 7 key |
+| ${NUM8}<br>${NUMPAD8}<br> | `VK_NUMPAD8` | Numeric keypad 8 key |
+| ${NUM9}<br>${NUMPAD9}<br> | `VK_NUMPAD9` | Numeric keypad 9 key |
+| ${F1}<br> | `VK_F1` | F1 key | F10 key | F11 key | F12 key | F13 key | F14 key | F15 key | F16 key | F17 key | F18 key | F19 key |
+| ${F2}<br> | `VK_F2` | F2 key | F20 key | F21 key | F22 key | F23 key | F24 key |
+| ${F3}<br> | `VK_F3` | F3 key |
+| ${F4}<br> | `VK_F4` | F4 key |
+| ${F5}<br> | `VK_F5` | F5 key |
+| ${F6}<br> | `VK_F6` | F6 key |
+| ${F7}<br> | `VK_F7` | F7 key |
+| ${F8}<br> | `VK_F8` | F8 key |
+| ${F9}<br> | `VK_F9` | F9 key |
+| ${F10}<br> | `VK_F10` | F10 key |
+| ${F11}<br> | `VK_F11` | F11 key |
+| ${F12}<br> | `VK_F12` | F12 key |
+| ${F13}<br> | `VK_F13` | F13 key |
+| ${F14}<br> | `VK_F14` | F14 key |
+| ${F15}<br> | `VK_F15` | F15 key |
+| ${F16}<br> | `VK_F16` | F16 key |
+| ${F17}<br> | `VK_F17` | F17 key |
+| ${F18}<br> | `VK_F18` | F18 key |
+| ${F19}<br> | `VK_F19` | F19 key |
+| ${F20}<br> | `VK_F20` | F20 key |
+| ${F21}<br> | `VK_F21` | F21 key |
+| ${F22}<br> | `VK_F22` | F22 key |
+| ${F23}<br> | `VK_F23` | F23 key |
+| ${F24}<br> | `VK_F24` | F24 key |
+| ${LEFTSHIFT}<br>${LSHIFT}<br> | `VK_LSHIFT` | Left SHIFT key |
+| ${RIGHTSHIFT}<br>${RSHIFT}<br> | `VK_RSHIFT` | Right SHIFT key |
+| ${LEFTCONTROL}<br>${LCTRL}<br> | `VK_LCONTROL` | Left CONTROL key |
+| ${RIGHTCONTROL}<br>${RCTRL}<br> | `VK_RCONTROL` | Right CONTROL key |
+| ${LEFTMENU}<br>${LMENU}<br>${LALT}<br> | `VK_LMENU` | Left MENU key |
+| ${RIGHTMENU}<br>${RMENU}<br>${RALT}<br> | `VK_RMENU` | Right MENU key |
+| ${IMEPROCESS}<br> | `VK_PROCESSKEY` | IME PROCESS key |
+| ${LBUTTON}<br> | `VK_LBUTTON` | Left mouse button |
+| ${RBUTTON}<br> | `VK_RBUTTON` | Right mouse button |
+| ${CANCEL}<br> | `VK_CANCEL` | Control-break processing |
+| ${MBUTTON}<br> | `VK_MBUTTON` | Middle mouse button (three-button mouse) |
+| ${XBUTTON1}<br> | `VK_XBUTTON1` | X1 mouse button |
+| ${XBUTTON2}<br> | `VK_XBUTTON2` | X2 mouse button |
