@@ -2,7 +2,8 @@
 
 |**Command**|Virtual-Key Code|Description|
 |-----------|---------|----------|
-|${BACKSPACE}<br>${BS}<br>${BKSP}<br> | `VK_BACK` | BACKSPACE key |
+| ${DOLLAR}<br> | - | Simulate inputing `$` |
+| ${BACKSPACE}<br>${BS}<br>${BKSP}<br> | `VK_BACK` | BACKSPACE key |
 | ${SPACE}<br> | `VK_SPACE` | SPACEBAR |
 | ${TAB}<br> | `VK_TAB` | TAB key |
 | ${CLEAR}<br> | `VK_CLEAR` | CLEAR key |
