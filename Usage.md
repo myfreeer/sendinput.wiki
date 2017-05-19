@@ -11,6 +11,7 @@ Command Format:
 * `${COMMAND Parameter1}` for commands having 1 Parameter
 * `${COMMAND Parameter1 Parameter2}` for commands having 2 Parameters
 
+All Parameters **must** be pure integer with a maximum of 10 digits.  
 See [[Command with Parameters]] for more details.
 
 ## Examples
@@ -32,7 +33,7 @@ Command Format:
 |---------|--------------|
 |`${CTRL+a}` | Ctrl + A |
 |`${ALT+F4}` | Alt + F4 |
-|`${CTRL+SHIFT+R} | Ctrl + Shift + R |
+|`${CTRL+SHIFT+R}` | Ctrl + Shift + R |
 
 # Limits
 * Non-ASCII characters cannot be parsed, and a message box of error would be shown.
