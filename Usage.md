@@ -37,3 +37,4 @@ Command Format:
 
 # Limits
 * Non-ASCII characters cannot be parsed, and a message box of error would be shown.
+* Maximum length of [Simple Commands](#simple-command) is `15` and maximum digits of parameters is `9`
