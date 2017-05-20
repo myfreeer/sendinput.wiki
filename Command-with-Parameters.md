@@ -1,7 +1,7 @@
 # Command with 1 Parameter
 |Command|Description|Parameter|Example|
 |----|------------|----------|----------|
-|SLEEP|Wait some time before parsing next command| time in millisecond|`${SLEEP 500}`|
+|SLEEP<br>WAIT|Wait some time before parsing next command| time in millisecond|`${SLEEP 500}`|
 |CAPS<br>CAPSLOCK|Switch Caps Lock Status| `0` to disable and `1` to enable|`${CAPS 1}`|
 |NUM<br>NUMLOCK|Switch Num Lock Status| `0` to disable and `1` to enable|`${NUM 1}`|
 |SCROLLLOCK|Switch Scroll Lock Status| `0` to disable and `1` to enable|`${SCROLLLOCK 1}`|
