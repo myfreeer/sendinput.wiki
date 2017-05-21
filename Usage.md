@@ -1,6 +1,8 @@
 # Normal Input
 Just run commands like `sendinput string you want to input`, which would simply input `string you want to input`.
 
+Or use `start /wait sendinput command` to wait for sendinput to finish inputing command
+
 # Simple Command
 Command Format: `${COMMAND}`, note that things inside `${}` will always have to be uppercase to be recognized.
 
