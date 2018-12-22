@@ -60,4 +60,4 @@ Command Format:
 # Limits
 * Non-ASCII characters cannot be parsed, and a message box of error would be shown.
 * Maximum length of [Simple Commands](#simple-command) is `15` and maximum digits of parameters is `9`
-* Maximum length of one command-line is [`8191`](https://stackoverflow.com/a/3205048/6848772) for `sendinput`, use `sendinput_io` for larger commands
+* Maximum length of one command-line is [`8191`](https://stackoverflow.com/a/3205048/6848772) for `sendinput` due to limits by windows, use `sendinput_io` for larger commands.
